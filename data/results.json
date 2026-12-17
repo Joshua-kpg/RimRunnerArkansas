@@ -5774,6 +5774,18 @@
    "verified": true,
    "winner": "home"
   },
+  "4a85fdca-a9c0-49ab-958c-3c1e2a8b177c": {
+   "awayMp": "fc48a369-9849-43a9-8f25-5cb57e80103d",
+   "awayScore": 37,
+   "date": "2026-12-16",
+   "forfeit": false,
+   "homeMp": "bd14edf9-a077-4502-8ed9-ba74a7b68f63",
+   "homeScore": 52,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
   "4ab57ed3-b561-4274-9fb1-31d96be304a5": {
    "awayMp": "b926163b-0f93-4cff-9ca5-c6f6b947f50e",
    "awayScore": 58,
@@ -9172,7 +9184,7 @@
    "forfeit": false,
    "gameId": "ar26-1088",
    "homeMp": "46d7a397-122c-45e3-b8db-e9be6db155e5",
-   "homeScore": 55,
+   "homeScore": 57,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
