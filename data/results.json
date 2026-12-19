@@ -85,6 +85,19 @@
    "state": "applied",
    "winner": "home"
   },
+  "00badc9c-2b26-49f8-b96f-b5cd473ee075": {
+   "awayMp": "48fe1606-56fa-49b5-953e-175cc2d4d019",
+   "awayScore": 60,
+   "date": "2026-12-18",
+   "forfeit": false,
+   "gameId": "ar26-1160",
+   "homeMp": "36dcf971-c550-4c92-a0d8-e75bb687ee60",
+   "homeScore": 48,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "00befa2f-07e9-43e9-8851-036d0e808ef3": {
    "awayMp": "99d25a45-401a-4584-9fbe-553a5850f32d",
    "awayScore": 36,
@@ -3527,6 +3540,19 @@
    "verified": true,
    "winner": "away"
   },
+  "298ad8bb-6198-4cc1-b9b3-724890d6897d": {
+   "awayMp": "51745c78-ec36-451e-b59a-58d931ff3565",
+   "awayScore": 65,
+   "date": "2026-12-18",
+   "forfeit": false,
+   "gameId": "ar26-1170",
+   "homeMp": "cc4209e3-8f96-4f1d-83b8-e3e29882ad7b",
+   "homeScore": 40,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "298afd72-cfc8-4b5c-854b-586ce98658e1": {
    "awayMp": "d19c6027-00ad-42f7-8dfe-8297e1ebe25d",
    "awayScore": 21,
@@ -4331,12 +4357,12 @@
   },
   "314945d0-9d00-413e-8df7-23d5025551df": {
    "awayMp": "ee2ccff7-4318-41eb-b579-daab09a802ac",
-   "awayScore": 53,
+   "awayScore": 55,
    "date": "2026-12-18",
    "forfeit": false,
    "gameId": "ar26-1206",
    "homeMp": "a91fc638-8be3-47f4-b2b6-5e8d3d5d630a",
-   "homeScore": 54,
+   "homeScore": 56,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
@@ -10519,6 +10545,21 @@
    "gameType": "non-conference",
    "homeMp": "5d7f071d-83da-469c-9290-00a3dfae907b",
    "homeScore": 64,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "home"
+  },
+  "80066449-13c8-479f-8ecd-a25b592e8bc5": {
+   "awayMp": "7f9075e5-44b9-4577-b9a9-d52f52fafa75",
+   "awayScore": 38,
+   "date": "2026-12-18",
+   "forfeit": false,
+   "gameId": "ar26-x376",
+   "gameType": "conference",
+   "homeMp": "6f7abb9b-64d3-46d5-a01d-8dda93b242eb",
+   "homeScore": 40,
    "neutral": false,
    "source": "scores-page",
    "state": "applied",
