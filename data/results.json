@@ -9237,6 +9237,21 @@
    "state": "applied",
    "winner": "away"
   },
+  "67da316f-449d-4ee8-a2c6-520bb9cff25c": {
+   "awayMp": "a14f79e5-4779-4755-9c1a-d4ce00ddd245",
+   "awayScore": 63,
+   "date": "2026-12-22",
+   "forfeit": false,
+   "gameId": "ar26-x387",
+   "gameType": "non-conference",
+   "homeMp": "cc4209e3-8f96-4f1d-83b8-e3e29882ad7b",
+   "homeScore": 43,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "away"
+  },
   "683dc49f-6fe1-472f-893f-9fcc2bc11515": {
    "awayMp": "4b731f39-bb94-4a4f-9a29-360908c3f94b",
    "awayScore": 62,
